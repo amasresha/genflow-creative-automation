@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  genflow:
+    build: .
+    container_name: genflow-poc
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - STABLE_DIFFUSION_API_KEY=${STABLE_DIFFUSION_API_KEY}
+    volumes:
+      - ./outputs:/app/outputs
+      - ./cache:/app/cache
+      - ./logs:/app/logs
+      - ./data:/app/data
+    stdin_open: true
+    tty: true
