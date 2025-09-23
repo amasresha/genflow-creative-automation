@@ -1,26 +1,30 @@
-# GenFlow Creative Automation POC
+# GenFlow Creative Automation
 
-AI-powered creative automation pipeline for generating multi-format social media campaigns.
+Creative automation pipeline for social media campaigns using AI image generation.
 
-## Quick Start
+## Setup
 
-1. Clone the repository
-2. Copy `.env.example` to `.env` and add your API keys
-3. Install dependencies: `pip install -r requirements.txt`
-4. Run: `python genflow_cli.py --help`
-
-## Project Structure
-
-```
-genflow-poc/
-├── src/              # Source code
-├── tests/            # Test files
-├── data/             # Input data
-├── outputs/          # Generated assets
-├── cache/            # Cache directory
-└── logs/             # Application logs
+```bash
+pip install -r requirements.txt
+python genflow_cli.py --run inputs/sports_drink_campaign.json
 ```
 
-## Documentation
+## Usage
 
-See `/docs` for detailed documentation.
+```bash
+# Basic run
+python genflow_cli.py --run inputs/sports_drink_campaign.json
+
+# Use local diffusion
+python genflow_cli.py --run inputs/organic_snacks_campaign.json --use-diffusion
+```
+
+## Structure
+
+- `inputs/` - Campaign JSON files
+- `outputs/` - Generated assets organized by campaign
+- `src/` - Source code
+
+## Output
+
+Generates creative assets in 3 aspect ratios (1:1, 9:16, 16:9) with compliance checking and text overlays.

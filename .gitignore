@@ -37,3 +37,19 @@ Thumbs.db
 .coverage
 htmlcov/
 .pytest_cache/
+
+# Demo and media files
+demo/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Additional Python artifacts
+*.egg-info/
+build/
+dist/
+
+# Temporary files
+*.tmp
+*.temp

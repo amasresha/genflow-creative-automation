@@ -1,0 +1,26 @@
+{
+  "campaign_id": "CAMP_2025_Q4_003",
+  "products": [
+    {
+      "name": "Nature's Crunch Granola",
+      "category": "Breakfast",
+      "key_features": ["Organic oats", "Honey sweetened", "High fiber"],
+      "brand_colors": ["#8B4513", "#FFD700"]
+    },
+    {
+      "name": "Mountain Trail Mix",
+      "category": "Snack",
+      "key_features": ["Premium nuts", "Dried fruits", "No added salt"],
+      "brand_colors": ["#228B22", "#D2691E"]
+    }
+  ],
+  "target_region": "North America",
+  "target_audience": {
+    "age_range": "25-45",
+    "interests": ["outdoor", "hiking", "sustainability"],
+    "location": "Suburban areas",
+    "language": "en"
+  },
+  "campaign_message": "Naturally Delicious, Sustainably Sourced",
+  "tone": "casual"
+}

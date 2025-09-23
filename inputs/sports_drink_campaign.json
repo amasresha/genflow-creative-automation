@@ -1,0 +1,26 @@
+{
+  "campaign_id": "CAMP_2025_Q4_005",
+  "products": [
+    {
+      "name": "PowerBoost Energy Drink",
+      "category": "Beverage",
+      "key_features": ["Natural caffeine", "Zero sugar", "Vitamin B complex"],
+      "brand_colors": ["#FF6B35", "#004E89"]
+    },
+    {
+      "name": "VitaGlow Protein Bar",
+      "category": "Snack",
+      "key_features": ["20g protein", "Organic ingredients", "No artificial flavors"],
+      "brand_colors": ["#2ECC71", "#F39C12"]
+    }
+  ],
+  "target_region": "North America",
+  "target_audience": {
+    "age_range": "18-35",
+    "interests": ["fitness", "sports", "health"],
+    "location": "Urban areas",
+    "language": "en"
+  },
+  "campaign_message": "Fuel Your Peak Performance",
+  "tone": "energetic"
+}
